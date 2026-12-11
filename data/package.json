@@ -1,0 +1,15 @@
+{
+  "build": "qk72-f99161",
+  "stack": [
+    "python",
+    "ruby",
+    "php"
+  ],
+  "flags": {
+    "core": false,
+    "utils": false,
+    "misc": true
+  },
+  "revision": 108,
+  "rev": "nu9v-4f32"
+}
