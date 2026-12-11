@@ -1,0 +1,5 @@
+# rocket-league-menu gems (build qk72-f99161)
+source "https://rubygems.org"
+
+gem "rake"
+# 9ubg-98eb
