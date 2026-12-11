@@ -1,0 +1,6 @@
+# qk72-f99161
+*.pyc
+vendor/
+tmp/
+composer.lock
+# pc2t-ee68
